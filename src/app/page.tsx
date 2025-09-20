@@ -20,9 +20,9 @@ const Page = () => {
       </div>
 
       <div className="relative aspect-[4/3] w-full">
-        <img src="/mix.jpg" alt="Home Image" width="600" height="400" />
+        <img src="/lapi.jfif" alt="Home Image" width="600" height="400" />
         <Image
-          src="/hero.jpg"
+          src="/lapi.jfif"
           alt="Homepage hero image"
           fill
           className="object-cover rounded-lg shadow"
